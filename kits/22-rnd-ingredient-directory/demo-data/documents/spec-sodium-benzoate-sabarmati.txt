@@ -1,0 +1,23 @@
+# Spec pack — Sodium Benzoate — Sabarmati Speciality Ingredients Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Sodium Benzoate
+INCI / common name: Sodium Benzoate
+CAS: 532-32-1
+Function: Preservative
+Grade: Food and cosmetic
+Allergens: None declared
+Vegan: Yes
+Halal: Certified, certificate HOL-SSI-SB-2026, valid to 2027-04-30
+Regulatory notes (PLACEHOLDER only): FSSAI INS 211 — usage limits apply, confirm current schedule. EU food / cosmetics — usage limits apply, confirm current listing. This pack does not state a permitted use level.
+Shelf life: 36 months
+Storage: Dry, ambient
+Cost band (demo): LOW
+SDS summary: Dust may irritate. Not classified as a hazardous substance in this demo pack.
+Last pack revision: 2026-09-10
+

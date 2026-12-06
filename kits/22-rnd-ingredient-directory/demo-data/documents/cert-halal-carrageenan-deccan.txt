@@ -1,0 +1,16 @@
+# Halal certificate (copy) — Carrageenan — Deccan Hydrocolloids Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Certificate ID: HOL-DCH-CAR-2025
+Issuer: Deccan Halal Assessment Board (fictional body, demo only)
+Product: Kappa carrageenan, Deccan Hydrocolloids Pvt Ltd
+Valid from: 2025-12-11
+Valid to: 2026-12-10
+Status as of extract time 2026-11-27: EXPIRING (within 30 days).
+This is a synthetic certificate for playbook testing. It is not a real Halal certification.
+

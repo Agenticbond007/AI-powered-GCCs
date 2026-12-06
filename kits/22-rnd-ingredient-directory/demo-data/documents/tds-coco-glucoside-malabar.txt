@@ -1,0 +1,26 @@
+# TDS — Coco-Glucoside — Malabar Oleochemicals Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Coco-Glucoside
+INCI / common name: Coco-Glucoside
+CAS: PLACEHOLDER — supplier listed 110615-47-9 as a typical alkyl-glucoside identifier; confirm the exact substance or blend CAS before any master entry. Do not treat this as a verified CAS.
+Function: Surfactant, cleanser
+Grade: Cosmetic, claimed vegetable
+Origin: Stated as coconut fatty alcohol and glucose, vegetable
+Allergens: Not stated on this TDS — GAP
+Vegan: Claimed yes; no formal statement attached — GAP
+Halal: Not provided — GAP
+Regulatory notes (PLACEHOLDER only): BIS / Cosmetic Rules 2020 and EU CosIng — confirm current listing. No India or EU clearance is given in this pack.
+Shelf life: 24 months (stated)
+Storage: Ambient, tightly closed
+Cost band (demo): MED
+SDS: Not included in this pack — GAP. Request a current SDS.
+Certificates: None attached — GAP
+Last revision: 2026-11-18
+This is an introductory TDS only. It is not an approval for use.
+

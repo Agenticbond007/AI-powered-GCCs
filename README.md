@@ -25,6 +25,7 @@ Free AI agent kits for India's global capability centres (GCCs). Each kit runs o
 | Access Request Drafting | IT · Access | [19-access-request-drafting.zip](https://github.com/Agenticbond007/AI-powered-GCCs/raw/main/downloads/19-access-request-drafting.zip) |
 | Inbound Query Triage | Customer service · Intake | [20-inbound-query-triage.zip](https://github.com/Agenticbond007/AI-powered-GCCs/raw/main/downloads/20-inbound-query-triage.zip) |
 | Refund and Adjustment Drafts | Customer service · Adjustments | [21-refund-and-adjustment-drafts.zip](https://github.com/Agenticbond007/AI-powered-GCCs/raw/main/downloads/21-refund-and-adjustment-drafts.zip) |
+| R&D Ingredient Directory | R&D | [22-rnd-ingredient-directory.zip](https://github.com/Agenticbond007/AI-powered-GCCs/raw/main/downloads/22-rnd-ingredient-directory.zip) |
 
 All kits: [ai-powered-gccs-all-agent-kits.zip](https://github.com/Agenticbond007/AI-powered-GCCs/raw/main/downloads/ai-powered-gccs-all-agent-kits.zip)
 

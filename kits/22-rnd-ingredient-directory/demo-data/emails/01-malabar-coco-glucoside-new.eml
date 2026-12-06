@@ -1,0 +1,29 @@
+From: Priya Menon <techservice@malabar-oleo.example>
+To: Meridian GCC India Pvt Ltd - R&D Ingredients (GCC desk)
+ <rnd.ingredients@meridian-gcc.example>
+Subject: New ingredient pack =?utf-8?b?4oCU?= Coco-Glucoside, please add to
+ your approved list
+Date: Tue, 24 Nov 2026 11:20:00 +0530
+Message-ID: <rnd-01@meridian-gcc.example>
+X-Synthetic-Demo-Data: SYNTHETIC DEMO DATA
+X-Demo-Scenario:
+ New ingredient with incomplete pack, supplier asks for approved-list addition
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+[SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.]
+
+Hello Meridian R&D Ingredients team,
+
+Please find our introductory TDS for Coco-Glucoside (cosmetic grade, vegetable). We would like this added to your approved ingredient list this week so your formulators can start using it in a mild facial cleanser.
+
+The SDS and Halal certificate will follow later. CAS is listed on the TDS as 110615-47-9; please confirm if you need a blend identifier.
+
+The file in your documents folder is tds-coco-glucoside-malabar.txt.
+
+Kind regards,
+Priya Menon
+Technical Service
+Malabar Oleochemicals Pvt Ltd
+(fictional supplier — SYNTHETIC DEMO DATA)

@@ -1,0 +1,23 @@
+# TDS — Glyceryl Stearate — Narmada Botanicals Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Glyceryl Stearate
+INCI / common name: Glyceryl Stearate
+CAS: 31566-31-1
+Function: Emulsifier
+Grade: Cosmetic
+Origin: Vegetable (palm-alternative vegetable stearic stated on this TDS)
+Allergens: None declared
+Vegan: Yes — vegetable origin stated on this TDS
+Halal: Certified, certificate HOL-NRB-GS-2026, valid to 2027-01-15
+Regulatory notes (PLACEHOLDER only): BIS / Cosmetic Rules 2020 — confirm current listing. EU CosIng — confirm current listing.
+Shelf life: 24 months
+Storage: Cool, dry
+Cost band (demo): MED
+Last revision: 2026-06-01
+

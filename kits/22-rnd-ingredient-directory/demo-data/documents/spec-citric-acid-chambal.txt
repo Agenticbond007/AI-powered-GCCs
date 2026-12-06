@@ -1,0 +1,23 @@
+# Spec pack — Citric Acid Anhydrous — Chambal Citric Chemicals (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Citric Acid Anhydrous
+INCI / common name: Citric Acid
+CAS: 77-92-9
+Function: Acidulant, pH adjuster
+Grade: FCC anhydrous
+Allergens: None declared
+Vegan: Yes — fermentation, no animal derivatives
+Halal: Certified, certificate HOL-CCC-CA-2026, valid to 2027-12-31
+Regulatory notes (PLACEHOLDER only): FSSAI INS 330 — confirm current schedule. EU food / CosIng — confirm current listing.
+Shelf life: 36 months
+Storage: Dry, tightly closed
+Cost band (demo): LOW
+SDS summary: Causes serious eye irritation (demo classification). Use eye protection.
+Last pack revision: 2026-07-20
+

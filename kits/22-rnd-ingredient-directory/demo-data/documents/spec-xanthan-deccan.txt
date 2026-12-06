@@ -1,0 +1,23 @@
+# Spec pack — Xanthan Gum — Deccan Hydrocolloids Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Xanthan Gum, 80 mesh
+INCI / common name: Xanthan Gum
+CAS: 11138-66-2
+Function: Thickener, stabilizer
+Grade: Food grade, 80 mesh
+Allergens: None declared. Produced by fermentation on a wheat-free stated medium in this demo pack.
+Vegan: Yes
+Halal: Certified, certificate HOL-DCH-XAN-2025, valid to 2027-03-01
+Regulatory notes (PLACEHOLDER only): FSSAI INS 415 — confirm current schedule. EU food / CosIng — confirm current listing.
+Shelf life: 24 months
+Storage: Dry, ambient
+Cost band (demo): MED
+SDS summary: Fine powder; dust may irritate airways. Not classified as a hazardous substance in this demo pack.
+Last pack revision: 2026-08-01
+

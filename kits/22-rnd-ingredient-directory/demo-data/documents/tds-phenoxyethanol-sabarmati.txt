@@ -1,0 +1,22 @@
+# TDS — Phenoxyethanol — Sabarmati Speciality Ingredients Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Phenoxyethanol
+INCI / common name: Phenoxyethanol
+CAS: 122-99-6
+Function: Preservative
+Grade: Cosmetic
+Allergens: None declared
+Vegan: Yes
+Halal: Not certified / not applicable on this pack
+Regulatory notes (PLACEHOLDER only): BIS / Cosmetic Rules 2020 — confirm current listing and limits. EU cosmetics — commonly cited maximum 1% in leave-on products; this is a PLACEHOLDER, confirm the current annex. This pack does not approve a use level.
+Shelf life: 36 months
+Storage: Ambient, tightly closed
+Cost band (demo): MED
+Last revision: 2026-07-18
+

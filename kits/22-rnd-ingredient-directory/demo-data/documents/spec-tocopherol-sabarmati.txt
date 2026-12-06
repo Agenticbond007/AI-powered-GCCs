@@ -1,0 +1,23 @@
+# Spec pack — DL-alpha-Tocopherol — Sabarmati Speciality Ingredients Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: DL-alpha-Tocopherol
+INCI / common name: Tocopherol
+CAS: 10191-41-0  (DL-alpha-tocopherol; not a mixed-tocopherol CAS)
+Function: Antioxidant
+Grade: Food and cosmetic
+Allergens: None declared
+Vegan: Yes — stated synthetic / non-animal source in this pack
+Halal: Certified, certificate HOL-SSI-TOC-2026, valid to 2027-02-28
+Regulatory notes (PLACEHOLDER only): FSSAI — confirm current schedule. EU food / CosIng — confirm current listing.
+Shelf life: 18 months
+Storage: Cool, dark, under nitrogen if opened
+Cost band (demo): HIGH
+SDS summary: May irritate eyes. Combustible liquid when heated. Standard industrial hygiene.
+Last pack revision: 2026-10-30
+

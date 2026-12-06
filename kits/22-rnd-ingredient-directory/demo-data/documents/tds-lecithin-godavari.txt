@@ -1,0 +1,22 @@
+# TDS — Soy Lecithin (fluid) — Godavari Emulsifiers LLP (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Fluid soy lecithin
+INCI / common name: Lecithin
+CAS: 8002-43-4
+Function: Emulsifier
+Grade: Food grade, fluid
+Origin / composition: Produced from soybeans. ALLERGEN: contains SOY. Label as soy in finished-goods allergen statements.
+Vegan: Yes — plant origin
+Halal: Certified, certificate HOL-GDE-LEC-2026, valid to 2027-02-15
+Regulatory notes (PLACEHOLDER only): FSSAI INS 322 — confirm current schedule. EU food — confirm current listing.
+Shelf life: 18 months
+Storage: Cool, dry, away from light
+Cost band (demo): MED
+Last revision: 2026-10-01
+

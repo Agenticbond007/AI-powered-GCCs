@@ -1,0 +1,15 @@
+# SDS summary — Phenoxyethanol — Sabarmati Speciality Ingredients Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Phenoxyethanol
+CAS: 122-99-6
+Allergens: None declared
+Vegan: Yes
+Hazard summary (demo): Harmful if swallowed; causes eye irritation in this demo classification. Refer to the full SDS before handling.
+Last revision: 2026-07-18
+

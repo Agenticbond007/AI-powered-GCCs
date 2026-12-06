@@ -1,6 +1,6 @@
 # START HERE — AI-powered GCCs Free Agent Kits
 
-Twenty-one ready-to-run AI agent kits for transactional work in India's global capability centres (GCCs).
+Twenty-two ready-to-run AI agent kits for transactional work in India's global capability centres (GCCs).
 Each kit runs on **emails and exported files only**. No ERP login, no mailbox connection, no system access.
 
 > All demo data is SYNTHETIC DEMO DATA — fictional companies, people and numbers. Never real.
@@ -39,6 +39,7 @@ Each kit runs on **emails and exported files only**. No ERP login, no mailbox co
 | 19 | Access Request Drafting | IT | Turns intake emails into an access-request pack with roles, approvers, SoD checks and end dates |
 | 20 | Inbound Query Triage | Customer Service | Classifies customer emails, routes them to the right queue, and drafts a first response |
 | 21 | Refund and Adjustment Drafts | Customer Service | Drafts recommended credits or escalations from refund requests, invoices and policy |
+| 22 | R&D Ingredient Directory | R&D | Builds a draft ingredient master from specs and emails, flags gaps, conflicts and expiring certificates, and answers formulator questions |
 
 ## 3. Quick start — no access required
 

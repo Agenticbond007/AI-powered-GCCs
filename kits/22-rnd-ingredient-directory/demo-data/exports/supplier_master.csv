@@ -1,0 +1,8 @@
+# SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only. Export as of 2026-11-27 09:00 Asia/Calcutta (IST). Skip this comment line when parsing.
+SUPPLIER_ID,NAME,CITY,REGISTERED_EMAIL,CONTACT,CATEGORIES,DATA_CLASSIFICATION
+S-4101,Malabar Oleochemicals Pvt Ltd,Kochi,techservice@malabar-oleo.example,Priya Menon,"Humectants, surfactants",SYNTHETIC DEMO DATA
+S-4102,Narmada Botanicals Pvt Ltd,Vadodara,quality@narmada-botanicals.example,Arjun Patel,"Emulsifiers, emollients",SYNTHETIC DEMO DATA
+S-4103,Godavari Emulsifiers LLP,Hyderabad,regulatory@godavari-emulsifiers.example,Lakshmi Rao,"Emulsifiers, lecithins",SYNTHETIC DEMO DATA
+S-4104,Deccan Hydrocolloids Pvt Ltd,Hyderabad,qa@deccan-hydrocolloids.example,Imran Qureshi,"Thickeners, hydrocolloids",SYNTHETIC DEMO DATA
+S-4105,Chambal Citric Chemicals,Indore,quality@chambal-citric.example,Rohit Jain,Acidulants,SYNTHETIC DEMO DATA
+S-4106,Sabarmati Speciality Ingredients Pvt Ltd,Ahmedabad,docs@sabarmati-ingredients.example,Neha Trivedi,"Preservatives, antioxidants",SYNTHETIC DEMO DATA

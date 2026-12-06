@@ -1,0 +1,24 @@
+# Spec pack — Sorbitan Stearate — Godavari Emulsifiers LLP (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Sorbitan Stearate (sorbitan monostearate)
+INCI / common name: Sorbitan Stearate
+CAS: 1338-41-6
+Function: Emulsifier
+Grade: Food (INS 491) and cosmetic, vegetable
+Origin: Vegetable stearic source stated
+Allergens: None declared
+Vegan: Yes
+Halal: Certified, certificate HOL-GDE-SMS-2026, valid to 2027-07-31
+Regulatory notes (PLACEHOLDER only): FSSAI INS 491 — confirm current schedule. EU food / CosIng — confirm current listing.
+Shelf life: 24 months
+Storage: Ambient, dry
+Cost band (demo): MED
+SDS summary: Not classified as a hazardous substance in this demo pack. Dust: standard industrial hygiene.
+Last pack revision: 2026-10-22
+

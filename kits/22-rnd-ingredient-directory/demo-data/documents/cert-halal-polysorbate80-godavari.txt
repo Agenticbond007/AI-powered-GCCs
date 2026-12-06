@@ -1,0 +1,16 @@
+# Halal certificate (copy) — Polysorbate 80 — Godavari Emulsifiers LLP (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Certificate ID: HOL-GDE-PS80-2025
+Issuer: Deccan Halal Assessment Board (fictional body, demo only)
+Product: Polysorbate 80, Godavari Emulsifiers LLP
+Valid from: 2025-11-01
+Valid to: 2026-10-31
+Status as of extract time 2026-11-27: EXPIRED.
+This is a synthetic certificate for playbook testing. It is not a real Halal certification.
+

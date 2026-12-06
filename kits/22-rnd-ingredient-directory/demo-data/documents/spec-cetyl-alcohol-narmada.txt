@@ -1,0 +1,24 @@
+# Spec pack — Cetyl Alcohol — Narmada Botanicals Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Cetyl Alcohol 95%, vegetable
+INCI / common name: Cetyl Alcohol
+CAS: 36653-82-4
+Function: Co-emulsifier, emollient
+Grade: Cosmetic, vegetable 95%
+Origin: Vegetable fatty alcohol
+Allergens: None declared
+Vegan: Yes
+Halal: Certified, certificate HOL-NRB-CA-2026, valid to 2027-08-01
+Regulatory notes (PLACEHOLDER only): BIS / Cosmetic Rules 2020 — confirm current listing. EU CosIng — confirm current listing.
+Shelf life: 36 months
+Storage: Ambient, dry
+Cost band (demo): MED
+SDS summary: Not classified as a hazardous substance in this demo pack. Molten product can burn; handle hot material with care.
+Last pack revision: 2026-10-20
+

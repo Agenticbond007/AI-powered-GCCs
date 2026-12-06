@@ -1,0 +1,15 @@
+# SDS summary — Polysorbate 80 — Godavari Emulsifiers LLP (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Polysorbate 80
+CAS: 9005-65-6
+Allergens: None declared
+Vegan: Vegetable origin stated
+Hazard summary (demo): May cause slight eye irritation. Not otherwise classified as hazardous in this demo pack.
+Last revision: 2026-05-12
+

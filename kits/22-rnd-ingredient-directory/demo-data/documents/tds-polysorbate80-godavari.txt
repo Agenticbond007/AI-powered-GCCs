@@ -1,0 +1,22 @@
+# TDS — Polysorbate 80 — Godavari Emulsifiers LLP (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Polysorbate 80
+INCI / common name: Polysorbate 80
+CAS: 9005-65-6
+Function: Emulsifier
+Grade: Food (INS 433) and cosmetic
+Allergens: None declared
+Vegan: Yes — vegetable fatty acid source stated
+Halal: See separate certificate on file (HOL-GDE-PS80-2025)
+Regulatory notes (PLACEHOLDER only): FSSAI INS 433 — confirm current schedule. EU food / CosIng — confirm current listing.
+Shelf life: 24 months
+Storage: Ambient, tightly closed
+Cost band (demo): MED
+Last revision: 2026-05-12
+

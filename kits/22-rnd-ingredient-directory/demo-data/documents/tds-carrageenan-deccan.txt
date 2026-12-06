@@ -1,0 +1,23 @@
+# TDS — Carrageenan (kappa) — Deccan Hydrocolloids Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Kappa carrageenan, food grade
+INCI / common name: Carrageenan
+CAS: 9000-07-1
+Function: Thickener, gelling agent
+Grade: Food grade, kappa
+Allergens: None declared
+Vegan: Yes — seaweed origin
+Halal: See separate certificate on file (HOL-DCH-CAR-2025)
+Regulatory notes (PLACEHOLDER only): FSSAI INS 407 — confirm current schedule. EU food — confirm current listing.
+Shelf life: 24 months
+Storage: Dry, ambient
+Cost band (demo): MED
+Last revision: 2026-03-15
+SDS: Not included in this pack. Request a current SDS from the supplier.
+

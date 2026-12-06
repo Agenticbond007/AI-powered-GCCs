@@ -1,0 +1,17 @@
+# SDS summary — Glyceryl Stearate — Narmada Botanicals Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Glyceryl Stearate
+CAS: 31566-31-1
+Composition / origin: Glyceryl monostearate. Raw-material origin: tallow (bovine). Not a vegetable grade in this SDS.
+Allergens: None declared. Animal origin is relevant to vegan and some Halal / dietary claims.
+Vegan: No — animal-derived (tallow)
+Hazard summary (demo): Not classified as a hazardous substance in this demo pack. Dust or melt fumes: standard industrial hygiene.
+Last revision: 2026-11-10
+NOTE: This SDS disagrees with the 2026-06-01 TDS on origin and vegan status. Flag as a document conflict. Do not silently prefer one source.
+

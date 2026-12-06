@@ -1,0 +1,23 @@
+# Spec pack — Potassium Sorbate — Sabarmati Speciality Ingredients Pvt Ltd (fictional)
+
+> SYNTHETIC DEMO DATA — fictional. Not a real company, person, invoice, bank account, tax identifier, employee, or payment. For playbook testing only.
+
+Document date in this demo: 2026-11-01. Evaluate against extract time 2026-11-27 09:00 Asia/Calcutta (IST).
+All suppliers, people, certificates and commercial terms are fictional. Ingredient names and CAS numbers that are well-established public identifiers may be real; they are used here only as demo labels.
+
+
+Product: Potassium Sorbate
+INCI / common name: Potassium Sorbate
+CAS: 24634-61-5
+Function: Preservative
+Grade: Food and cosmetic
+Allergens: None declared
+Vegan: Yes
+Halal: Certified, certificate HOL-SSI-PS-2026, valid to 2027-05-31
+Regulatory notes (PLACEHOLDER only): FSSAI INS 202 — usage limits apply, confirm current schedule. EU food / cosmetics — usage limits apply, confirm current listing. This pack does not state a permitted use level.
+Shelf life: 24 months
+Storage: Dry, dark
+Cost band (demo): LOW
+SDS summary: Dust may irritate eyes and airways. Not otherwise classified as hazardous in this demo pack.
+Last pack revision: 2026-08-28
+
